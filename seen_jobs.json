@@ -1,6 +1,7 @@
 {
   "seen_urls": [
     "https://in.indeed.com/viewjob?jk=008ac9f72e89797e",
+    "https://in.indeed.com/viewjob?jk=013ddbef07cdbedf",
     "https://in.indeed.com/viewjob?jk=0169b41e5b836cb5",
     "https://in.indeed.com/viewjob?jk=043e58b0e4ad0da8",
     "https://in.indeed.com/viewjob?jk=047aa191162e4161",
@@ -236,6 +237,7 @@
     "https://jobicy.com/jobs/173069-senior-product-marketing-manager-ireland-remote-2",
     "https://jobicy.com/jobs/173070-senior-product-marketing-manager-spain-remote-2",
     "https://jobicy.com/jobs/173071-senior-product-marketing-manager-sweden-remote-2",
+    "https://jobicy.com/jobs/174193-revenue-accounting-manager-united-states-remote",
     "https://www.glassdoor.co.in/job-listing/j?jl=1009906675484",
     "https://www.glassdoor.co.in/job-listing/j?jl=1010332776669",
     "https://www.glassdoor.co.in/job-listing/j?jl=1010332891340",
@@ -309,6 +311,6 @@
     "https://www.indeed.com/viewjob?jk=fc669f76d0c0527d",
     "https://www.linkedin.com/jobs/view/4493138826"
   ],
-  "last_updated": "2027-01-01T05:00:40.869314+00:00",
-  "count": 308
+  "last_updated": "2027-01-01T14:26:30.633827+00:00",
+  "count": 310
 }
